@@ -1,0 +1,29 @@
+# Normalize text files to LF in repo, CRLF on checkout (Windows-friendly)
+* text=auto
+
+# Dotnet source files
+*.cs      text diff=csharp
+*.csproj  text
+*.sln     text eol=crlf
+*.props   text
+*.targets text
+
+# Markdown & docs
+*.md      text
+*.json    text
+*.yml     text
+*.yaml    text
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+
+# Prevent generated binaries from diff noise
+*.dll binary
+*.exe binary
+*.pdb binary
+
+

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-Topic.Sample.Project-4a945a2c-1875-434f-8a75-8e94884815c7</UserSecretsId>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+	  <PackageReference Include="RabbitMQ.Client" Version="7.1.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.10" />
+    <PackageReference Include="Polly" Version="8.6.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Shared\RabbitMqConfiguration.cs" Link="Infrastructure\RabbitMqConfiguration.cs" />
+  </ItemGroup>
+</Project>

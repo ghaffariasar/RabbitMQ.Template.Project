@@ -1,0 +1,58 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Auto-generated files
+*.lock.json
+project.lock.json
+project.fragment.lock.json
+
+# Visual Studio caches/options
+.vs/
+.vscode/
+
+# Dotnet artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.deps.json
+*.runtimeconfig.json
+*.nuget.cache
+
+# Rider / JetBrains
+.idea/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Backups
+*.bak
+*.tmp
+*.swp
+
+# Coverage / test results
+TestResult*/
+coverage*/
+*.coverage
+*.coveragexml
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local tooling
+.env
+.env.*
+node_modules/
+
+
